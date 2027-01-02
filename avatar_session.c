@@ -34,13 +34,13 @@
 #include <unistd.h>
 
 #include "avatar_menu.h"
-#include "avatar_loss.h"
 #include "radio_fpvos.h"
 #include "tg_contract.h"
 #include "tg_popup.h"
 #include "tg_status.h"
 #include "tg_ui.h"
 #include "tgc.h"
+#include "avatar_loss.h"
 
 #define VIEW TG_PATH_CURRENT "/mods/avatar/bin/fpvos_view"
 #define ASSETS TG_PATH_CURRENT "/mods/avatar/assets"
